@@ -58,8 +58,17 @@ CRS = (
 )
 
 
+# Since 2026-12 data: Warszawa has ROK_BUDOWY instead of DATA,
+# Warszawa-Okolice has GMINA instead of DZIELNICA
+COLUMN_RENAMES = {"ROK_BUDOWY": "DATA", "GMINA": "DZIELNICA"}
+
+
 def generateCurrentGeojson(outputPath: Path):
-    frames = [geopandas.read_file(p, crs=CRS) for p in shapefilePaths if p.exists()]
+    frames = [
+        geopandas.read_file(p, crs=CRS).rename(columns=COLUMN_RENAMES)
+        for p in shapefilePaths
+        if p.exists()
+    ]
     data = pandas.concat(frames, ignore_index=True) if len(frames) > 1 else frames[0]
     for col in data.select_dtypes(include="string").columns:
         data[col] = data[col].astype(object)
@@ -75,9 +84,12 @@ def generateGeojsonGit(gitHash: str) -> Path:
     if checkGitHashes()[0] != gitHash:
         gitCheckout(gitHash)
         needsReturn = True
-    generateCurrentGeojson(outputPath)
-    if needsReturn:
-        gitCheckout("-")
+    try:
+        generateCurrentGeojson(outputPath)
+    finally:
+        # Go back to the original branch even if generation fails
+        if needsReturn:
+            gitCheckout("-")
     return outputPath
 
 
@@ -149,7 +161,7 @@ def generateDiff(lastPath: Path, previousPath: Path):
 def main():
     gitHashes = checkGitHashes()
     lastHash = gitHashes[0]
-    previousHash = "8ac47fe"  # TODO: gitHashes[1]
+    previousHash = gitHashes[1]
     lastPath = generateGeojsonGit(lastHash)
     previousPath = generateGeojsonGit(previousHash)
     generateCurrentGeojson(geojsonDirectory / "latest.geojson")
