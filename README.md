@@ -26,6 +26,7 @@ Zmiany i wersje:
 - Aktualizacja z dnia 22.07.2024
 - Aktualizacja z dnia 07.10.2025
 - Aktualizacja z dnia 12.02.2026
+- Aktualizacja z dnia 18.12.2026
 
 W pliku latestDiff.geojson znajduje się infrastruktura zmodyfikowana od ostatniej aktualizacji.
 

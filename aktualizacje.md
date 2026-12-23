@@ -1,5 +1,88 @@
 # Pełna lista zmian i aktualizacji
 
+## Zmiany od poprzedniej wersji (10.08.2026):
+
+#### Ogólne:
+- zmiana nazwy atrybutu: Rok budowy/remontu -> Rok budowy;
+- utworzenie nowego atrybutu: Rok ostatniej przebudowy/remontu.
+
+#### Gotowe:
+- Al. Jana Pawła (Rondo ONZ – Al. “Solidarności”) - DDR i kontraruch
+- Ledóchowskiej - przebudowa i budowa DDR
+- Równoległa - DDR
+- Giserska (Habicha - Herbu Oksza) - DDR
+- Kłobucka (rej. Taborowej) - DDR
+- Handelsmana – DDR
+- Kinetyczna - CPR
+- Dźwigowa/Parowcowa - pasy rowerowe
+- Żupnicza - pasy rowerowe
+- Połczyńska/Sochaczewska - przejazdy i przebudowa DDR
+- Nowaka-Jeziorańskiego - przebudowa DDR i przejazd
+- Al. Jerozolimskie nr 184 – 194 - przebudowa DDR i wyniesienie przejazdów
+- Kościeszów - przebudowa CPR na DDR
+- Powstańców Śląskich/Radiowa - łącznik DDR + inne
+- Al. Armii Ludowej (przy Pomniku Daszyńskiego) - przebudowa DDR
+- Al. Stanów Zjednoczonych - przebudowa DDR w ramach odbudowy wiaduktów
+- Modlińska (Familijna - Żerańska) - remont DDR
+- Modlińska (Konwaliowa - Kanał Żerański) - remont DDR
+- Surowieckiego - remont DDR
+- Dolina Służewiecka (Nowoursynowska - Potok Służewiecki) - remont CPR
+- Koszykowa - remont pasów rowerowych
+- Kijowska/Objazdowa - przebudowa przejazdu
+- Jabłoni, Zakręcona - kontraruch Białołęka
+- Narbutta - kontraruch Mokotów
+- Angorska, Holenderska, Londyńska, Niekłańska, Peszteńska, Walecznych, Wawerska, Witolińska – kontraruch Praga-Południe
+- Środkowa, Jagiellońska (rej. Batalionu Platerówek) - kontraruch Praga-Północ
+- Konotopska - kontraruch Ursus
+- Brokla, Smolna – kontraruch Śródmieście
+- Błotna, Drapińska, Fantazyjna, Fioletowa, Gilarska, Karkonoszy, Leśniewska, Mrozowska, Reichera, Samarytanka, Solińskiego, Uranowa, Wojskowa – kontraruch Targówek
+- Mickiewicza/Zajączka - łącznik CPR do skweru
+- Lazurowa/Landowskiej - łącznik DDR
+- ul. Morskie Oko, Park Szustrów i Park Promenada – inne
+- Słowackiego/Cieszkowskiego - inne
+- Most Świętokrzyski (dojazd do Nadwiślańska Ścieżki Rekreacyjnej) - inne
+- Dworkowa - łącznik - inne
+
+#### W budowie:
+- Woronicza - DDR
+- Aleja Centralna (Pasaż Iłłakowiczówny) – DDR
+- Wysockiego (Kiejstuta - Palestyńska) - DDR i przejazdy
+- Marywilska/Odlewnicza - DDR i przejazd
+- Giserska/Hennela – DDR
+- Górczewska i Lazurowa (rej. Rondo Radia Wolna Europa) – przebudowa DDR
+- JP2/Anielewicza - przebudowa DDR
+- Wołoska (Al. Wilanowska – Uniechowskiego) - remont DDR
+- Wybrzeże Gdyńskie (nr 16 - Gwiaździsta, str. zachodnia) - remont DDR
+- Rosoła (nr 19 - Jeżewskiego) - remont DDR
+- Park przy Lesie Bielańskim - remont DDR
+- Oboźna/Dynasy - przebudowa wlotu kontraruchu
+- Ciepła - kontraruch Wola
+- Olesińska i Grażyny - kontraruch Mokotów
+
+#### Warszawski Obszar Funkcjonalny (WOF, dawniej „Pod Warszawą”):
+- Brwinów - Zgoda - kontrapas + CPR, Rynek – inne, Czubin-Milęcin - DDR i CPR, Owsiana – DDR (w budowie), Biskupice – CPR (w budowie)
+- Grodzisk Maz. - Prosta - DDR, Daleka, Aleja Mokronoskich, Montwiłła, Osowiecka – CPR, Nadarzyńska - CPR (w budowie), Królewska - DDR (w budowie)
+- Marki - Wspólna - CPR
+- Karczew - Witosa - DDR
+- Konstancin-Jeziorna - Piaseczyńska-Pułaskiego - DDR/CPR
+- Lesznowola - Marysin – Zdrowotna - CPR
+- Łomianki - Wiślana - DDR, Pancerz – CPR, Rolnicza - korekta
+- Nowa Wieś - Grodziska – CPR
+- Otwock – Narutowicza – DDR (w budowie)
+- Urszulin - Jabłoniowa - CPR
+- Janki - Al. Krakowska – CPR
+- Milanówek - Brwinowska – CPR, Żabie Oczko, Spacerowa, Sportowa, Pasieczna - kontraruch
+- Nieporęt - Wczasowa – DDR (w budowie)
+- Parzniew - 36 Pułku Piechoty Legii Akademickiej – CPR
+- Piaseczno - Julianowska-Przesmyckiego – DDR, Kuropatwy – pasy rowerowe
+- Piastów - Bohaterów Wolności, Piłsudskiego - CPR
+- Podkowa Leśna - Słowicza, Miejska, Akacjowa, Modrzewiowa, Kasztanowa, Klonowa, Kościelna, Bluszczowa - kontraruch
+- Stara Wieś - Jemiołowa - CPR
+- Sulejówek - Przejazd-Krasińskiego - DDR
+- Wołomin - DW634, Fieldorfa - DDR
+- Ząbki - Batorego - CPR, 
+- Zielonka - Sportowa, Białej Góry - CPR, DW634 – DDR
+
 ## Zmiany od poprzedniej wersji (29.06.2026):
 
 #### Gotowe:
